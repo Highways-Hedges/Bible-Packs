@@ -1,0 +1,54 @@
+# Bible Packs
+
+Downloadable Bible translations for the Highways & Hedges Bible app. The app reads
+`catalog.json` and downloads each `.biblepack` file from this repository.
+
+Each pack contains the Bible text and the app's own additions: section headings,
+chain references, chapter dates and Bible maps.
+
+## Packs and licences
+
+| Pack | Language | Translation | Licence |
+|---|---|---|---|
+| `en-kjv` | English | King James Version | Public domain |
+| `ta-union` | Tamil (தமிழ்) | Tamil Union Version | Public domain ¹ |
+| `hi-ov` | Hindi (हिन्दी) | Hindi O.V. (Old Version) | Public domain ² |
+| `te-ov` | Telugu (తెలుగు) | Telugu O.V. (Old Version) | Public domain ² |
+| `kn-ov` | Kannada (ಕನ್ನಡ) | Kannada O.V. (Old Version) | Public domain ² |
+| `ml-ov` | Malayalam (മലയാളം) | Sathyavedapusthakam 1910 (modern script) | Public domain ² |
+| `or-ov` | Odia (ଓଡ଼ିଆ) | Odia Bible 1958 | Public domain ² |
+| `gu-irv` | Gujarati (ગુજરાતી) | Indian Revised Version (IRV) | CC BY-SA 4.0 ³ |
+| `mr-irv` | Marathi (मराठी) | Indian Revised Version (IRV) | CC BY-SA 4.0 ³ |
+| `bn-irv` | Bengali (বাংলা) | Indian Revised Version (IRV) | CC BY-SA 4.0 ³ |
+| `pa-irv` | Punjabi (ਪੰਜਾਬੀ) | Indian Revised Version (IRV) | CC BY-SA 4.0 ³ |
+| `as-irv` | Assamese (অসমীয়া) | Indian Revised Version (IRV) | CC BY-SA 4.0 ³ |
+
+¹ Held to be in the public domain by the Madras High Court in *Mohan C. Lazarus &
+A. Appadurai v. Bible Society of India*, C.S. 603/2014 (2019).
+
+² Published before 1966. Later spelling-only revisions do not renew copyright
+(cf. the same judgment).
+
+³ **Indian Revised Version (IRV)**
+
+- Gujarati: Copyright © 2019 Bridge Connectivity Solutions.
+- Marathi: Copyright © 2017, 2019 Bridge Connectivity Solutions.
+- Bengali: Copyright © 2018, 2019 Bridge Connectivity Solutions Pvt. Ltd.
+- Punjabi: Copyright © 2017, 2019 Bridge Connectivity Solutions.
+- Assamese: Copyright © 2017, 2018 Bridge Connectivity Solutions.
+
+These texts are licensed under the
+[Creative Commons Attribution-ShareAlike 4.0 International licence](https://creativecommons.org/licenses/by-sa/4.0/)
+and were obtained from [eBible.org](https://ebible.org).
+
+**Changes made:** the IRV texts are repackaged in the app's pack format, and section
+headings, chain references, chapter dates and maps have been added. These adapted
+IRV packs are shared under the same CC BY-SA 4.0 licence.
+
+## Maps
+
+The maps in every pack are built from:
+
+- [Natural Earth](https://www.naturalearthdata.com) (public domain).
+- Place locations from [OpenBible.info](https://www.openbible.info/geo/),
+  licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
