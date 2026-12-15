@@ -52,3 +52,9 @@ The maps in every pack are built from:
 - [Natural Earth](https://www.naturalearthdata.com) (public domain).
 - Place locations from [OpenBible.info](https://www.openbible.info/geo/),
   licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Fonts
+
+The `fonts` folder holds the app's downloadable fonts for the Indian languages, unchanged
+from [Google Fonts](https://github.com/google/fonts). Each is under the SIL Open Font
+Licence 1.1; its copyright and licence are in `fonts/OFL-<font>.txt`.
