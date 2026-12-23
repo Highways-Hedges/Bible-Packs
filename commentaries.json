@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "commentaries": [
+  {
+   "id": "clarke",
+   "name": "Commentary and Critical Notes on the Bible",
+   "abbr": "Clarke",
+   "author": "Adam Clarke",
+   "language": "English",
+   "lang": "en",
+   "pack_version": 1,
+   "format": 1,
+   "licence": "Public domain",
+   "size": 13025404,
+   "sha256": "b91c1f925beb22271a59517517130a8da164aa555e27f7aa98672135efca3cf6",
+   "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/clarke.commentary"
+  },
+  {
+   "id": "henry",
+   "name": "Commentary on the Whole Bible",
+   "abbr": "Henry",
+   "author": "Matthew Henry",
+   "language": "English",
+   "lang": "en",
+   "pack_version": 1,
+   "format": 1,
+   "licence": "Public domain",
+   "size": 19755132,
+   "sha256": "ed22a2942dc24b0d556a2cc2f23a91d2041776bd8abd720640937f15d06c8d95",
+   "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/henry.commentary"
+  },
+  {
+   "id": "newton",
+   "name": "Observations upon the Prophecies of Daniel, and the Apocalypse of St. John",
+   "abbr": "Newton",
+   "author": "Isaac Newton",
+   "language": "English",
+   "lang": "en",
+   "pack_version": 1,
+   "format": 1,
+   "licence": "Public domain",
+   "size": 200828,
+   "sha256": "35a2560e07cbcd8a3d8e9a01ca43e45e432dc254302b917ff1d05b489705457d",
+   "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/newton.commentary"
+  }
+ ]
+}

@@ -59,3 +59,14 @@ The maps in every pack are built from:
 The `fonts` folder holds the app's downloadable fonts for the Indian languages, unchanged
 from [Google Fonts](https://github.com/google/fonts). Each is under the SIL Open Font
 Licence 1.1; its copyright and licence are in `fonts/OFL-<font>.txt`.
+
+## Commentaries
+
+The app reads `commentaries.json` and downloads each `.commentary` file. Built by
+`tools/build_commentaries.py` in the app's repository. All are public domain.
+
+| File | Commentary | Source |
+|---|---|---|
+| `clarke` | Adam Clarke, Commentary and Critical Notes on the Bible | CrossWire module `Clarke` (text from Wikisource) |
+| `henry` | Matthew Henry, Commentary on the Whole Bible | CrossWire module `MHC` (text from the Christian Classics Ethereal Library) |
+| `newton` | Isaac Newton, Observations upon the Prophecies of Daniel, and the Apocalypse of St. John | Project Gutenberg ebook 16878 |
