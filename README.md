@@ -12,6 +12,13 @@ the translations of the app's timeline, character cards and family trees into it
 | Pack | Language | Translation | Licence |
 |---|---|---|---|
 | `en-kjv` | English | King James Version | Public domain |
+| `en-bsb` | English | Berean Standard Bible | Public domain ⁴ |
+| `en-web` | English | World English Bible | Public domain ⁵ |
+| `en-asv` | English | American Standard Version (1901) | Public domain ⁵ |
+| `en-rv` | English | Revised Version (1895) | Public domain ⁵ |
+| `en-ylt` | English | Young's Literal Translation | Public domain ⁵ |
+| `en-darby` | English | Darby Translation | Public domain ⁵ |
+| `en-webster` | English | Webster Bible (1833) | Public domain ⁵ |
 | `ta-union` | Tamil (தமிழ்) | Tamil Union Version | Public domain ¹ |
 | `hi-ov` | Hindi (हिन्दी) | Hindi O.V. (Old Version) | Public domain ² |
 | `te-ov` | Telugu (తెలుగు) | Telugu O.V. (Old Version) | Public domain ² |
@@ -41,6 +48,13 @@ A. Appadurai v. Bible Society of India*, C.S. 603/2014 (2019).
 These texts are licensed under the
 [Creative Commons Attribution-ShareAlike 4.0 International licence](https://creativecommons.org/licenses/by-sa/4.0/)
 and were obtained from [eBible.org](https://ebible.org).
+
+⁴ Dedicated to the public domain by its publisher in 2023; text from
+[BereanBible.com](https://bereanbible.com).
+
+⁵ Texts from [eBible.org](https://ebible.org). Brackets around words the translators
+supplied are left out (those around doubtful passages stay), as is Darby's `*` before
+"word", and a few words doubled by a slip in the Webster file are written once.
 
 **Changes made:** the IRV texts are repackaged in the app's pack format, and section
 headings, chain references, chapter dates and maps have been added. These adapted
