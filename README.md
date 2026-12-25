@@ -82,5 +82,22 @@ The app reads `commentaries.json` and downloads each `.commentary` file. Built b
 | File | Commentary | Source |
 |---|---|---|
 | `clarke` | Adam Clarke, Commentary and Critical Notes on the Bible | CrossWire module `Clarke` (text from Wikisource) |
+| `gill` | John Gill, Exposition of the Old and New Testament | [Free Use Bible API](https://bible.helloao.org) |
 | `henry` | Matthew Henry, Commentary on the Whole Bible | CrossWire module `MHC` (text from the Christian Classics Ethereal Library) |
 | `newton` | Isaac Newton, Observations upon the Prophecies of Daniel, and the Apocalypse of St. John | Project Gutenberg ebook 16878 |
+
+## Dictionary
+
+The app reads `dictionaries.json` and downloads `strongs.dictionary`: Strong's Hebrew and
+Greek dictionaries, with the word of each that stands behind every phrase of the King James
+Version. It is not public domain as a whole, and is shared under the terms of its sources:
+
+- James Strong's dictionaries (1890, 1894): public domain. JSON edition by
+  [Open Scriptures](https://github.com/openscriptures/strongs), CC BY-SA.
+- Which word stands where: the `KJV` module of the
+  [CrossWire Bible Society](https://crosswire.org), GPL.
+- How the Greek words are said: the CrossWire module `StrongsGreek`, public domain.
+
+The file is a zip holding an SQLite database, which is its own editable form. The scripts that
+build it from those sources are in `source/`: `python build_strongs.py`, with `en-kjv.db`
+(the `pack.db` inside `en-kjv.biblepack`) in `packs/`.

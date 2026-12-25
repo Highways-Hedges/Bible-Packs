@@ -30,6 +30,20 @@
    "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/henry.commentary"
   },
   {
+   "id": "gill",
+   "name": "Exposition of the Entire Bible",
+   "abbr": "Gill",
+   "author": "John Gill",
+   "language": "English",
+   "lang": "en",
+   "pack_version": 1,
+   "format": 1,
+   "licence": "Public domain",
+   "size": 27062396,
+   "sha256": "2ead25e7bc790bc1fe9fa7fa3d6ec88b7f4cf91833671d67865dca89c3222fa8",
+   "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/gill.commentary"
+  },
+  {
    "id": "newton",
    "name": "Observations upon the Prophecies of Daniel, and the Apocalypse of St. John",
    "abbr": "Newton",

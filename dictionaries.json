@@ -1,0 +1,18 @@
+{
+ "format": 1,
+ "dictionaries": [
+  {
+   "id": "strongs",
+   "name": "Strong's Hebrew and Greek Dictionaries",
+   "abbr": "Strong's",
+   "language": "English",
+   "lang": "en",
+   "pack_version": 1,
+   "format": 1,
+   "licence": "James Strong's text: public domain. JSON edition: Open Scriptures, CC BY-SA. Word numbers of the KJV: CrossWire Bible Society, GPL.",
+   "size": 3794241,
+   "sha256": "01dd732ee89fe4699a8d2bb10ad68b132c679a7eab0e112383dd33403a11b223",
+   "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/strongs.dictionary"
+  }
+ ]
+}
