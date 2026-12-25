@@ -123,8 +123,8 @@
    "pack_version": 2,
    "format": 1,
    "licence": "Public domain (Mohan C. Lazarus & A. Appadurai v. Bible Society of India, Madras HC, C.S. 603/2014, 2019)",
-   "size": 3735456,
-   "sha256": "fc8067b0042bbd1bbab44cbc7a97e39686f246a4ce3380f6e973cbe93ca21df9",
+   "size": 3744612,
+   "sha256": "921461cfd44636cde6fba760ef5f7920d95950cd55ce91e9c025063d3a8c3c01",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/ta-union.biblepack"
   },
   {
@@ -137,8 +137,8 @@
    "pack_version": 2,
    "format": 1,
    "licence": "Public domain (pre-1966 publication; spelling-only revisions do not renew copyright, cf. Mohan C. Lazarus v. Bible Society of India, Madras HC, 2019)",
-   "size": 3316461,
-   "sha256": "1a40f4388825e00a93facf30ec4ced61163dfe05e359b70611515fd9a789708b",
+   "size": 3318267,
+   "sha256": "9693f2320fb10ecd737babf7ee41482fa92c430483fbf48a8098e1c8e962460e",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/hi-ov.biblepack"
   },
   {
@@ -151,8 +151,8 @@
    "pack_version": 2,
    "format": 1,
    "licence": "Public domain (pre-1966 publication; spelling-only revisions do not renew copyright, cf. Mohan C. Lazarus v. Bible Society of India, Madras HC, 2019)",
-   "size": 3391301,
-   "sha256": "ea51dae5aa6794b4282b73b431bfc067be53f86c01ebf114d54865f7f47f7700",
+   "size": 3391937,
+   "sha256": "273eb7716cadecf951cf16356c5e2a20c65f6e6d5edc0b7e9b9ac501e10ab258",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/te-ov.biblepack"
   },
   {
@@ -165,8 +165,8 @@
    "pack_version": 2,
    "format": 1,
    "licence": "Public domain (pre-1966 publication; spelling-only revisions do not renew copyright, cf. Mohan C. Lazarus v. Bible Society of India, Madras HC, 2019)",
-   "size": 3343441,
-   "sha256": "347a244ecd892aee3592fc2fbb4d1d894484c7184c7bd6432180845fc8ac50cb",
+   "size": 3345658,
+   "sha256": "71de6b6b2bdb1b2444bd9c927727979437751497bbb25bba6eb04ead18bfebae",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/kn-ov.biblepack"
   },
   {
@@ -179,8 +179,8 @@
    "pack_version": 2,
    "format": 1,
    "licence": "Public domain (pre-1966 publication; spelling-only revisions do not renew copyright, cf. Mohan C. Lazarus v. Bible Society of India, Madras HC, 2019)",
-   "size": 3321622,
-   "sha256": "8accaf390a2240255fb91660d6ce1a64eb4babf8fb8e5aaa9b392a05c1e436bf",
+   "size": 3321479,
+   "sha256": "3ad86dcfedf362dfe66f38e2bec2d25fbdad115d86d6be30226f3f6e06e8df17",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/ml-ov.biblepack"
   },
   {
@@ -193,8 +193,8 @@
    "pack_version": 2,
    "format": 1,
    "licence": "Public domain (pre-1966 publication; spelling-only revisions do not renew copyright, cf. Mohan C. Lazarus v. Bible Society of India, Madras HC, 2019)",
-   "size": 3336493,
-   "sha256": "d1f0b17a4dcee1310746be4b003b35c6c2c097f93a6e25d0ee7a779c65debe2b",
+   "size": 3336743,
+   "sha256": "55618b90bd6be3d6a5a42c6fb2a429a7180f39dd67e8322f12b17e8ec70c6835",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/or-ov.biblepack"
   },
   {
@@ -207,8 +207,8 @@
    "pack_version": 2,
    "format": 1,
    "licence": "Copyright © 2019 Bridge Connectivity Solutions. Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
-   "size": 3371953,
-   "sha256": "6a31ae640ab2836b150250310d4bde07c42001c5044b297babf54791f9d57136",
+   "size": 3373602,
+   "sha256": "9754936fd2817448aef1ff64bbac3e2f89ffd059e4bef2ddb7c4c299a2bc45b7",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/gu-irv.biblepack"
   },
   {
@@ -221,8 +221,8 @@
    "pack_version": 2,
    "format": 1,
    "licence": "Copyright © 2017, 2019 Bridge Connectivity Solutions. Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
-   "size": 3488577,
-   "sha256": "da409e0b2a65b8a1e448bd248ac713a42bfa1b7538c82c0f77c4260f4c8e9483",
+   "size": 3488739,
+   "sha256": "daea885c8fcdfc4774fd2c73755090b00ff113d597cce5533c825dab51c2f166",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/mr-irv.biblepack"
   },
   {
@@ -235,8 +235,8 @@
    "pack_version": 2,
    "format": 1,
    "licence": "Copyright © 2018, 2019 Bridge Connectivity Solutions Pvt. Ltd.. Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
-   "size": 3300470,
-   "sha256": "35b324ece169ed90b9186bffc313f3b42dd158da8f4c6155502ac7f5864fe427",
+   "size": 3301470,
+   "sha256": "9bdbeebaa052346c6ec0e161eb4989aae488c8c8d68fdf94234de41126edee8a",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/bn-irv.biblepack"
   },
   {
@@ -249,8 +249,8 @@
    "pack_version": 2,
    "format": 1,
    "licence": "Copyright © 2017, 2019 Bridge Connectivity Solutions. Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
-   "size": 3326355,
-   "sha256": "39e6c0a18bc2eb1604a4da12392df0503d6dead1b1542bf6e18d42d3476d91fd",
+   "size": 3327355,
+   "sha256": "25344083fff07bf1f797c49fbcc0eabb61b33188586c62b85798a319f931686b",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/pa-irv.biblepack"
   },
   {
@@ -263,8 +263,8 @@
    "pack_version": 2,
    "format": 1,
    "licence": "Copyright © 2017, 2018 Bridge Connectivity Solutions. Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
-   "size": 3437718,
-   "sha256": "037f549b005b425b7574c790a25d3939662989062c5eaed231b75866339f8bc7",
+   "size": 3438157,
+   "sha256": "5327110c3f96f442f1605e3e77527e497f6608f701e3d7864d3558c82198cc2b",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/as-irv.biblepack"
   }
  ]

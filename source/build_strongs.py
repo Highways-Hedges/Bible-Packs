@@ -38,6 +38,7 @@ OPEN_SCRIPTURES = 'https://raw.githubusercontent.com/openscriptures/strongs/mast
 INFO = dict(id='strongs', name="Strong's Hebrew and Greek Dictionaries", abbr="Strong's",
             licence="James Strong's text: public domain. JSON edition: Open Scriptures, CC BY-SA. Word numbers of the KJV: CrossWire Bible Society, GPL.",
             source='github.com/openscriptures/strongs; SWORD modules KJV 3.1 and StrongsGreek 2.0, crosswire.org')
+OBJECT = 'H853'         # only marks the object of a verb and is not translated: left out beside the word that is
 TOKEN = re.compile(r"[^\W_]+(?:['’][^\W_]+)*")
 
 
@@ -90,6 +91,7 @@ def tagged(osis):
             group += 1
             lemma = re.search(r'lemma="([^"]*)"', part)
             nums = tuple(dict.fromkeys(f'{a}{int(b)}' for a, b in re.findall(r'strong:([HG])0*(\d+)', lemma[1] if lemma else '')))
+            nums = tuple(n for n in nums if n != OBJECT) or nums
         elif part == '</w>':
             nums = ()
         elif not part.startswith('<'):
