@@ -6,7 +6,7 @@ Downloadable Bible translations for the Highways & Hedges Bible app. The app rea
 Each pack contains the Bible text and the app's own additions: section headings,
 chain references, chapter dates and Bible maps. Each pack other than English also carries
 the translations of the app's timeline, character cards and family trees into its language, and the names on the
-maps of the app's atlas.
+maps of the app's atlas, the titles of its charts and the words of its Illustrations screens.
 
 ## Packs and licences
 
